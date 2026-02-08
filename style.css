@@ -1,0 +1,192 @@
+:root {
+    --bg: #f4f6f8;
+    --card: #ffffff;
+    --text: #111827;
+}
+
+body.dark {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f1f5f9;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+}
+#darkMode:checked ~ .dashboard {
+    background-color: #0f172a;
+}
+
+
+.card,
+.data-table {
+    background-color: var(--card);
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+}
+
+/* Layout */
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background-color: #111827;
+    color: white;
+    padding: 30px 20px;
+}
+
+.logo {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    padding: 12px 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.menu li i {
+    margin-right: 10px;
+}
+
+.menu li:hover,
+.menu li.active {
+    background-color: #1f2937;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Topbar */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.topbar input {
+    padding: 10px 15px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.profile {
+    background-color: #111827;
+    color: white;
+    padding: 12px;
+    border-radius: 50%;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    font-size: 16px;
+    color: #6b7280;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.table-section {
+    margin-top: 40px;
+}
+
+.table-section h2 {
+    margin-bottom: 15px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.data-table th,
+.data-table td {
+    padding: 14px;
+    text-align: left;
+}
+
+.data-table thead {
+    background-color: #f3f4f6;
+}
+
+.active {
+    color: green;
+    font-weight: 600;
+}
+
+.inactive {
+    color: red;
+    font-weight: 600;
+}
+#menuToggle:checked ~ .dashboard .sidebar {
+    width: 70px;
+}
+
+#menuToggle:checked ~ .dashboard .menu li {
+    text-align: center;
+}
+
+#menuToggle:checked ~ .dashboard .menu li i {
+    margin-right: 0;
+}
+@media (max-width: 768px) {
+
+    .sidebar {
+        display: none;
+    }
+
+    .topbar input {
+        width: 150px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .data-table {
+        font-size: 14px;
+    }
+}

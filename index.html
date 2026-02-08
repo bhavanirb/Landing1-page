@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input type="checkbox" id="darkMode" hidden>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+     <input type="checkbox" id="menuToggle" hidden>
+    <aside class="sidebar">
+       
+        <h2 class="logo">MyAdmin</h2>
+
+        <ul class="menu">
+            <li class="active"><i class="fa-solid fa-chart-line"></i> Dashboard</li>
+            <li><i class="fa-solid fa-users"></i> Users</li>
+            <li><i class="fa-solid fa-file"></i> Reports</li>
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Topbar -->
+        <div class="topbar">
+    <input type="text" placeholder="Search...">
+
+    <div class="top-actions">
+        <label for="darkMode" class="dark-toggle">🌙</label>
+        <div class="profile">
+            <i class="fa-solid fa-user"></i>
+        </div>
+    </div>
+</div>
+
+
+        <!-- Cards -->
+        <section class="cards">
+            <div class="card">
+                <h3>Total Users</h3>
+                <p>1,245</p>
+            </div>
+
+            <div class="card">
+                <h3>Revenue</h3>
+                <p>₹78,400</p>
+            </div>
+
+            <div class="card">
+                <h3>Orders</h3>
+                <p>320</p>
+            </div>
+
+            <div class="card">
+                <h3>Growth</h3>
+                <p>+18%</p>
+            </div>
+        </section>
+        <section class="table-section">
+    <h2>Recent Users</h2>
+
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Aarav</td>
+                <td>aarav@mail.com</td>
+                <td class="active">Active</td>
+            </tr>
+            <tr>
+                <td>Neha</td>
+                <td>neha@mail.com</td>
+                <td class="inactive">Inactive</td>
+            </tr>
+            <tr>
+                <td>Rahul</td>
+                <td>rahul@mail.com</td>
+                <td class="active">Active</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+
+    </main>
+</div>
+
+</body>
+</html>
